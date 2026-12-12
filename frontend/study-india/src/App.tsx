@@ -2,6 +2,10 @@ import React, { Suspense } from "react";
 import { BrowserRouter, Navigate, Route, Routes } from "react-router-dom";
 import { LanguageProvider } from "./context/LanguageContext";
 import PortalLayout from "./components/PortalLayout";
+import UnderConstructionPage from "./pages/UnderConstructionPage";
+
+// Toggle this flag to take study.draa.in into / out of Under Construction mode
+const UNDER_CONSTRUCTION = true;
 
 // ── Lazy-loaded pages for code-splitting ─────────────────────────────────────
 // Heavy pages (CoursesPage, CourseDetailPage) pull in the 2.5MB catalog data.
@@ -48,6 +52,10 @@ function PageLoader() {
 }
 
 export default function App() {
+  if (UNDER_CONSTRUCTION) {
+    return <UnderConstructionPage />;
+  }
+
   return (
     <LanguageProvider>
       <BrowserRouter>
