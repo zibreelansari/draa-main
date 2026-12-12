@@ -239,9 +239,9 @@ export default function DraaCorporateContact() {
                 <p>Choose the way that works best for you.</p>
                 <div>
                   {[
-                    [Phone, "Call us", "+91 11 4100 8450"],
+                    [Phone, "Call us", "080760 03728"],
                     [Mail, "Email us", "admin@draa.in"],
-                    [MessageCircle, "WhatsApp", "+91 98710 84500"],
+                    [MessageCircle, "WhatsApp", "080760 03728"],
                     [
                       CalendarClock,
                       "Schedule a call",
@@ -272,9 +272,9 @@ export default function DraaCorporateContact() {
                 <h2>Our office</h2>
                 <strong>DRAA (OPC) Private Limited</strong>
                 <p>
-                  B-62, First Floor, Defence Colony,
+                  Building no 1, 3rd floor, opp. Sapna cinema,
                   <br />
-                  New Delhi – 110024, India
+                  above Bikanervala Community centre, D Block, East of Kailash, New Delhi, Delhi 110065
                 </p>
                 <small>
                   <Clock3 size={13} /> Mon–Sat: 9:30 AM–6:30 PM IST
@@ -283,15 +283,15 @@ export default function DraaCorporateContact() {
             </div>
             <div className="contact-map-real">
               <iframe
-                title="DRAA office location in Defence Colony, New Delhi"
-                src="https://www.google.com/maps?q=B-62%2C%20First%20Floor%2C%20Defence%20Colony%2C%20New%20Delhi%2C%20110024%2C%20India&z=15&output=embed"
+                title="DRAA office location in East of Kailash, New Delhi"
+                src="https://www.google.com/maps?q=Building%20no%201%2C%203rd%20floor%2C%20opp.%20Sapna%20cinema%2C%20above%20Bikanervala%20Community%20centre%2C%20D%20Block%2C%20East%20of%20Kailash%2C%20New%20Delhi%2C%20Delhi%20110065&z=15&output=embed"
                 loading="lazy"
                 referrerPolicy="no-referrer-when-downgrade"
                 allowFullScreen
               />
               <a
                 className="contact-map-label"
-                href="https://www.google.com/maps/search/?api=1&query=B-62%2C%20Defence%20Colony%2C%20New%20Delhi%2C%20110024%2C%20India"
+                href="https://www.google.com/maps/search/?api=1&query=Building%20no%201%2C%203rd%20floor%2C%20opp.%20Sapna%20cinema%2C%20above%20Bikanervala%20Community%20centre%2C%20D%20Block%2C%20East%20of%20Kailash%2C%20New%20Delhi%2C%20Delhi%20110065"
                 target="_blank"
                 rel="noreferrer"
                 aria-label="Open DRAA office location in Google Maps"
@@ -299,7 +299,7 @@ export default function DraaCorporateContact() {
                 <MapPin size={26} />
                 <span>
                   <strong>DRAA (OPC) Private Limited</strong>
-                  <small>B-62, Defence Colony · New Delhi 110024</small>
+                  <small>D Block, East of Kailash · New Delhi 110065</small>
                 </span>
               </a>
             </div>

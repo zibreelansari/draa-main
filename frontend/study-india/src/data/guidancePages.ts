@@ -220,8 +220,8 @@ export const guidancePages: Record<string, GuidancePage> = {
     heroImage: "/media/guidance-contact.jpg",
     sections: [
       { title: "Email", body: "admin@draa.in", items: ["Course and application guidance", "Institution enquiries", "Partnership discussions"] },
-      { title: "Telephone", body: "+91 11 4100 8450", items: ["Monday–Saturday", "9:30 AM–6:30 PM IST", "Appointments recommended"] },
-      { title: "Office", body: "B-62, First Floor, Defence Colony, New Delhi – 110024, India", items: ["DRAA (OPC) Private Limited", "Education Services", "Knowledge Management"] },
+      { title: "Telephone", body: "080760 03728", items: ["Monday–Saturday", "9:30 AM–6:30 PM IST", "Appointments recommended"] },
+      { title: "Office", body: "Building no 1, 3rd floor, opp. Sapna cinema, above Bikanervala Community centre, D Block, East of Kailash, New Delhi, Delhi 110065", items: ["DRAA (OPC) Private Limited", "Education Services", "Knowledge Management"] },
     ],
     ctaLabel: "Send an email",
     ctaHref: "mailto:admin@draa.in",

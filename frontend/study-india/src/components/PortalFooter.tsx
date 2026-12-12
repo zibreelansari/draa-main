@@ -69,12 +69,12 @@ export default function PortalFooter() {
           <a href="mailto:admin@draa.in">
             <Mail size={14} className="footer-icon-inline" /> admin@draa.in
           </a>
-          <a href="tel:+911141008450">
-            <Phone size={14} className="footer-icon-inline" /> +91 11 4100 8450
+          <a href="tel:+918076003728">
+            <Phone size={14} className="footer-icon-inline" /> 080760 03728
           </a>
           <span className="footer-address">
             <MapPin size={14} className="footer-icon-inline footer-icon-top" />
-            <span>B-62, First Floor, Defence Colony, New Delhi – 110024, India</span>
+            <span>Building no 1, 3rd floor, opp. Sapna cinema, above Bikanervala Community centre, D Block, East of Kailash, New Delhi, Delhi 110065</span>
           </span>
         </div>
       </div>

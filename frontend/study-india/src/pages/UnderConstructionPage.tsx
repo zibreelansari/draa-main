@@ -185,7 +185,7 @@ export default function UnderConstructionPage() {
           </a>
 
           <a
-            href="tel:+919097824112"
+            href="tel:+918076003728"
             style={{
               background: "rgba(255, 255, 255, 0.03)",
               border: "1px solid rgba(255, 255, 255, 0.09)",
@@ -217,9 +217,47 @@ export default function UnderConstructionPage() {
                 fontWeight: 500,
               }}
             >
-              +91 9097824112
+              080760 03728
             </span>
           </a>
+        </div>
+
+        {/* Office Location */}
+        <div
+          style={{
+            background: "rgba(255, 255, 255, 0.025)",
+            border: "1px solid rgba(255, 255, 255, 0.08)",
+            borderRadius: "12px",
+            padding: "14px 20px",
+            marginBottom: "30px",
+            display: "flex",
+            flexDirection: "column",
+            alignItems: "center",
+            gap: "4px",
+          }}
+        >
+          <span
+            style={{
+              fontSize: "11px",
+              textTransform: "uppercase",
+              letterSpacing: "0.08em",
+              color: "#d4a359",
+              fontWeight: 600,
+            }}
+          >
+            OFFICE LOCATION
+          </span>
+          <span
+            style={{
+              color: "#d6d2c9",
+              fontSize: "13px",
+              lineHeight: 1.5,
+              fontWeight: 400,
+            }}
+          >
+            Building no 1, 3rd floor, opp. Sapna cinema, above Bikanervala
+            Community centre, D Block, East of Kailash, New Delhi, Delhi 110065
+          </span>
         </div>
 
         {/* Reload Button */}

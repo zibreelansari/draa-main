@@ -98,13 +98,13 @@ export default function Footer({
             <div className="contact-item">
               <i className="bi bi-telephone"></i>
               <span className="contact-text">
-                <a href="tel:+911206565065" className="tel">+91 120-6565065</a>
+                <a href="tel:+918076003728" className="tel">080760 03728</a>
               </span>
             </div>
             <div className="contact-item">
               <i className="bi bi-geo-alt"></i>
               <span className="contact-text">
-                DRAA International Education Gateway, New Delhi, India
+                Building no 1, 3rd floor, opp. Sapna cinema, above Bikanervala Community centre, D Block, East of Kailash, New Delhi, Delhi 110065
               </span>
             </div>
           </div>

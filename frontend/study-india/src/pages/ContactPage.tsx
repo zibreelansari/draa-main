@@ -116,8 +116,8 @@ export default function ContactPage() {
                   </span>
                   <div>
                     <small style={{ color: "#64748b", fontSize: "11px", display: "block", fontWeight: "600" }}>Toll-Free International Helpline</small>
-                    <a href="tel:+911206565065" style={{ color: "#0f172a", fontWeight: "750", fontSize: "13px", textDecoration: "none" }}>
-                      +91 120 6565065
+                    <a href="tel:+918076003728" style={{ color: "#0f172a", fontWeight: "750", fontSize: "13px", textDecoration: "none" }}>
+                      080760 03728
                     </a>
                   </div>
                 </div>
@@ -129,7 +129,7 @@ export default function ContactPage() {
                   <div>
                     <small style={{ color: "#64748b", fontSize: "11px", display: "block", fontWeight: "600" }}>Coordination Secretariat</small>
                     <span style={{ color: "#0f172a", fontWeight: "700", fontSize: "12.5px" }}>
-                      Study in India Portal, New Delhi, India
+                      Building no 1, 3rd floor, opp. Sapna cinema, above Bikanervala Community centre, D Block, East of Kailash, New Delhi, Delhi 110065
                     </span>
                   </div>
                 </div>
